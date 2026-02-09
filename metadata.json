@@ -1,0 +1,5 @@
+{
+  "name": "HedgeMind Autonomous Researcher",
+  "description": "An institutional-grade autonomous trading strategy researcher powered by Gemini. It designs, backtests, and validates trading hypotheses through a multi-phase agentic workflow.",
+  "requestFramePermissions": []
+}
